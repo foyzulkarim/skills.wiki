@@ -1,1 +1,6 @@
-Welcome to the skills wiki!
+# Archived Issues
+
+A flat index of retired issue artifacts (requirements, architecture, task context, and code
+reviews), ascending by issue number.
+
+- [#35 — Generalize worktree/archive/release skills into dev-pipeline](issue-035)
